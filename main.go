@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"io"
 	"main/db"
+	"main/jobs"
 	"net/http"
 	"os"
 
@@ -31,7 +32,9 @@ func main() {
 	//	return
 	//}
 
-	db.TestDB()
+	//db.TestDB()
+
+	jobs.SetupJobs()
 }
 
 func ping(c *gin.Context) {
