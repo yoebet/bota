@@ -1,0 +1,30 @@
+### logs-getLogs
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=logs
+    &action=getLogs
+    &address={{ca}}
+    &fromBlock=0x3b30f44
+    &toBlock=0x3bf0f44
+    &page=1
+    &offset=10
+    &apikey={{apikey}}
+
+>> ./data/logs-getLogs.json
+
+
+### logs-getLogs-byTopic
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=logs
+    &action=getLogs
+    &address={{ca}}
+    &fromBlock=0x3b30f44
+    &toBlock=0x3bc0f44
+    &topic0=0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef
+    &page=1
+    &offset=10
+    &apikey={{apikey}}
+
+>> ./data/logs-byTopic.json
+

@@ -1,0 +1,34 @@
+### stats-tokensupply
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=stats
+    &action=tokensupply
+    &contractaddress={{ca}}
+    &apikey={{apikey}}
+
+>> ./data/stats-tokensupply.json
+
+
+### stats-ethprice
+GET https://api.etherscan.io/v2/api
+    ?chainid=1
+    &module=stats
+    &action=ethprice
+    &apikey={{apikey}}
+
+>> ./data/stats-ethprice.json
+
+
+### stats-chainsize
+GET https://api.etherscan.io/v2/api
+   ?chainid=1
+   &module=stats
+   &action=chainsize
+   &startdate=2025-08-01
+   &enddate=2025-08-31
+   &clienttype=geth
+   &syncmode=default
+   &sort=asc
+   &apikey={{apikey}}
+
+>> ./data/stats-chainsize.json

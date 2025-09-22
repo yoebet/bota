@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"main/bsc"
 	"main/db"
-	"main/jobs"
 	"net/http"
 	"os"
 
@@ -34,7 +34,9 @@ func main() {
 
 	//db.TestDB()
 
-	jobs.SetupJobs()
+	//jobs.SetupJobs()
+
+	bsc.TestBsc()
 }
 
 func ping(c *gin.Context) {

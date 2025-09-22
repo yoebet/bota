@@ -1,0 +1,118 @@
+{
+  "status": "1",
+  "message": "OK",
+  "result": [
+    {
+      "blockNumber": "23049711",
+      "chainTimeStamp": "2025-08-02",
+      "chainSize": "1461346963713",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23078355",
+      "chainTimeStamp": "2025-08-06",
+      "chainSize": "1466625315866",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23085514",
+      "chainTimeStamp": "2025-08-07",
+      "chainSize": "1467801530735",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23106989",
+      "chainTimeStamp": "2025-08-10",
+      "chainSize": "1469831584350",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23114145",
+      "chainTimeStamp": "2025-08-11",
+      "chainSize": "1471232204283",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23128455",
+      "chainTimeStamp": "2025-08-13",
+      "chainSize": "1473886336815",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23135620",
+      "chainTimeStamp": "2025-08-14",
+      "chainSize": "1475152856214",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23142766",
+      "chainTimeStamp": "2025-08-15",
+      "chainSize": "1476738235687",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23149933",
+      "chainTimeStamp": "2025-08-16",
+      "chainSize": "1475993330101",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23157096",
+      "chainTimeStamp": "2025-08-17",
+      "chainSize": "1477328188927",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23171440",
+      "chainTimeStamp": "2025-08-19",
+      "chainSize": "1479893278251",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23200101",
+      "chainTimeStamp": "2025-08-23",
+      "chainSize": "1480780979615",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23207271",
+      "chainTimeStamp": "2025-08-24",
+      "chainSize": "1483998243871",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23228780",
+      "chainTimeStamp": "2025-08-27",
+      "chainSize": "1485991818910",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23243105",
+      "chainTimeStamp": "2025-08-29",
+      "chainSize": "1489012105011",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    },
+    {
+      "blockNumber": "23250275",
+      "chainTimeStamp": "2025-08-30",
+      "chainSize": "1490225862986",
+      "clientType": "Geth",
+      "syncMode": "Default"
+    }
+  ]
+}

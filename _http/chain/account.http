@@ -1,0 +1,84 @@
+### account-balance
+GET https://api.etherscan.io/v2/api?
+    chainid={{chainid}}
+    &module=account
+    &action=balance
+    &address={{address}}
+    &tag=latest
+    &apikey={{apikey}}
+
+>> ./data/account-balance.json
+
+
+### account-tokentx
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=tokentx
+    &contractaddress={{ca}}
+    &address={{address}}
+    &page=1
+    &offset=100
+    &startblock=0
+    &endblock=62048927
+    &sort=asc
+    &apikey={{apikey}}
+
+>> ./data/account-tokentx.json
+
+
+### account-txlist
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=txlist
+    &address={{address}}
+    &startblock=0
+    &endblock=99999999
+    &page=1
+    &offset=10
+    &sort=asc
+    &apikey={{apikey}}
+
+>> ./data/account-txlist.json
+
+
+### account-fundedby
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=fundedby
+    &address={{address}}
+    &apikey={{apikey}}
+
+>> ./data/account-fundedby.json
+
+
+### account-txlistinternal
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=txlistinternal
+    &address={{address}}
+    &startblock=0
+    &endblock=99999999
+    &page=1
+    &offset=10
+    &sort=asc
+    &apikey={{apikey}}
+
+>> ./data/account-txlistinternal.json
+
+
+### account-tokenbalance
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=tokenbalance
+    &contractaddress={{ca}}
+    &address={{address}}
+    &tag=latest
+    &apikey={{apikey}}
+
+>> ./data/account-tokenbalance.json
+

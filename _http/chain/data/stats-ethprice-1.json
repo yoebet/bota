@@ -1,0 +1,10 @@
+{
+  "status": "1",
+  "message": "OK",
+  "result": {
+    "ethbtc": "0.0371228431739828",
+    "ethbtc_timestamp": "1758547951",
+    "ethusd": "4195.27902894273",
+    "ethusd_timestamp": "1758547942"
+  }
+}

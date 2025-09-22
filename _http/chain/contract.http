@@ -1,0 +1,11 @@
+### contract-getabi
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=contract
+    &action=getabi
+    &address={{ca}}
+    &apikey={{apikey}}
+
+>> ./data/contract-getabi.json
+
+###

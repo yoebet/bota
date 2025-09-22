@@ -1,0 +1,23 @@
+### block-getblocknobytime - 2025-09-23T00:00:00.000Z
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=block
+    &action=getblocknobytime
+    &timestamp=1758585600
+    &closest=before
+    &apikey={{apikey}}
+
+
+### block-getblocknobytime - 2025-09-22T00:00:00.000Z
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=block
+    &action=getblocknobytime
+    &timestamp=1758499200
+    &closest=before
+    &apikey={{apikey}}
+
+>> ./data/block-getblocknobytime.json
+
+###
+

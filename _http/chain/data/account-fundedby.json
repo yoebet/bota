@@ -1,0 +1,11 @@
+{
+  "status": "1",
+  "message": "OK",
+  "result": {
+    "block": 61836355,
+    "timeStamp": "1758376125",
+    "fundingAddress": "0x93afbc7528eadb3a7b089c6a1a281f8c45df2990",
+    "fundingTxn": "0x5e0a615c2782d635e7baa9fce242d6af8fe85e9e3c85add3f13e021dc28565d4",
+    "value": "10000000000000000"
+  }
+}

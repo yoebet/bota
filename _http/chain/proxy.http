@@ -1,0 +1,55 @@
+### proxy-eth_blockNumber
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=proxy
+    &action=eth_blockNumber
+    &apikey={{apikey}}
+
+>> ./data/proxy-eth_blockNumber.json
+
+
+### proxy-eth_getBlockByNumber
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=proxy
+    &action=eth_getBlockByNumber
+    &tag=0x3b30f44
+    &boolean=false
+    &apikey={{apikey}}
+
+>> ./data/proxy-eth_getBlockByNumber.json
+
+
+### proxy-eth_getTransactionByHash
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=proxy
+    &action=eth_getTransactionByHash
+    &txhash=0xa6e8be83551c89ebe4fdffa9430a06d34cff9dace85c81f3e9bafadfda43c028
+    &apikey={{apikey}}
+
+>> ./data/proxy-eth_getTransactionByHash.json
+
+
+### proxy-eth_getTransactionCount
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=proxy
+    &action=eth_getTransactionCount
+    &address={{address}}
+    &tag=latest
+    &apikey={{apikey}}
+
+>> ./data/proxy-eth_getTransactionCount.json
+
+
+### proxy-eth_getTransactionReceipt
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=proxy
+    &action=eth_getTransactionReceipt
+    &txhash=0xa6e8be83551c89ebe4fdffa9430a06d34cff9dace85c81f3e9bafadfda43c028
+    &apikey={{apikey}}
+
+>> ./data/proxy-eth_getTransactionReceipt.json
+

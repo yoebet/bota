@@ -1,0 +1,14 @@
+### getapilimit
+GET https://api.etherscan.io/v2/api
+    ?module=getapilimit
+    &action=getapilimit
+    &apikey={{apikey}}
+
+>> ./data/getapilimit.json
+
+
+### chainlist
+GET https://api.etherscan.io/v2/chainlist
+
+>> ./data/chainlist.json
+

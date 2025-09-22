@@ -1,0 +1,11 @@
+{
+  "status": "1",
+  "message": "OK",
+  "result": {
+    "creditsUsed": 35,
+    "creditsAvailable": 99965,
+    "creditLimit": 100000,
+    "limitInterval": "daily",
+    "intervalExpiryTimespan": "10:00:54"
+  }
+}
