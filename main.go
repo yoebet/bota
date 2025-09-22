@@ -1,6 +1,7 @@
 package main
 
 import (
+	"bufio"
 	"encoding/json"
 	"fmt"
 	"io"
@@ -10,11 +11,15 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
+var tmplsUrl = "https://testbird.online/api/strategy/grid/templates?symbol=ETH&mode=long"
+
 func main() {
 	r := gin.Default()
 
 	r.GET("/ping", ping)
-	r.GET("/tmpls", fetchTmpls)
+	r.GET("/tmpls-fetch", fetchTmpls)
+	r.GET("/tmpls-fetch2", fetchTmpls2)
+	r.GET("/tmpls-fetch-save", fetchSaveTmpls)
 	r.GET("/tmpls1", loadTmpls1)
 	r.GET("/tmpls2", loadTmpls2)
 	r.GET("/tmpls3", loadTmpls3)
@@ -32,15 +37,37 @@ func ping(c *gin.Context) {
 }
 
 func fetchTmpls(c *gin.Context) {
-	resp, err := http.Get("https://testbird.online/api/strategy/grid/templates?symbol=ETH&mode=long")
+	resp, err := http.Get(tmplsUrl)
 	if err != nil {
 		panic(err)
 	}
 	defer resp.Body.Close()
 
 	fmt.Println("Response status:", resp.Status)
+	bufio.NewReader(resp.Body).WriteTo(c.Writer)
+}
 
-	//bufio.NewReader(resp.Body).WriteTo(c.Writer)
+func fetchTmpls2(c *gin.Context) {
+	resp, err := http.Get(tmplsUrl)
+	if err != nil {
+		panic(err)
+	}
+	defer resp.Body.Close()
+	var dat map[string]interface{}
+	err = json.NewDecoder(resp.Body).Decode(&dat)
+	if err != nil {
+		panic(err)
+	}
+	c.IndentedJSON(http.StatusOK, dat)
+}
+
+func fetchSaveTmpls(c *gin.Context) {
+	resp, err := http.Get(tmplsUrl)
+	if err != nil {
+		panic(err)
+	}
+	defer resp.Body.Close()
+
 	byteData, err := io.ReadAll(resp.Body)
 	if err != nil {
 		panic(err)
