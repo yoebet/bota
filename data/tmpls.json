@@ -1,0 +1,38 @@
+[
+  {
+    "backtestingYield": null,
+    "bottomBound": 4084,
+    "createdAt": 1758078004000,
+    "gridNum": 30,
+    "gridStrideBy": "diff",
+    "leverage": 11,
+    "marginMode": "isolated",
+    "minMargin": 180,
+    "mode": "long",
+    "singleGridMaxProfit": 0.83,
+    "singleGridMinProfit": 0.67,
+    "strategyType": "radical",
+    "symbol": "ETH",
+    "templateId": 662,
+    "topBound": 5103.9,
+    "updatedAt": 1758224405000
+  },
+  {
+    "backtestingYield": null,
+    "bottomBound": 4134.6,
+    "createdAt": 1758078004000,
+    "gridNum": 29,
+    "gridStrideBy": "diff",
+    "leverage": 8,
+    "marginMode": "isolated",
+    "minMargin": 135,
+    "mode": "long",
+    "singleGridMaxProfit": 0.77,
+    "singleGridMinProfit": 0.63,
+    "strategyType": "conservative",
+    "symbol": "ETH",
+    "templateId": 663,
+    "topBound": 5053.3,
+    "updatedAt": 1758224405000
+  }
+]
