@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"main/db"
 	"net/http"
 	"os"
 
@@ -14,20 +15,23 @@ import (
 var tmplsUrl = "https://testbird.online/api/strategy/grid/templates?symbol=ETH&mode=long"
 
 func main() {
-	r := gin.Default()
+	//r := gin.Default()
+	//
+	//r.GET("/ping", ping)
+	//r.GET("/tmpls-fetch", fetchTmpls)
+	//r.GET("/tmpls-fetch2", fetchTmpls2)
+	//r.GET("/tmpls-fetch-save", fetchSaveTmpls)
+	//r.GET("/tmpls1", loadTmpls1)
+	//r.GET("/tmpls2", loadTmpls2)
+	//r.GET("/tmpls3", loadTmpls3)
+	//r.GET("/testdb", md)
+	//
+	//err := r.Run()
+	//if err != nil {
+	//	return
+	//}
 
-	r.GET("/ping", ping)
-	r.GET("/tmpls-fetch", fetchTmpls)
-	r.GET("/tmpls-fetch2", fetchTmpls2)
-	r.GET("/tmpls-fetch-save", fetchSaveTmpls)
-	r.GET("/tmpls1", loadTmpls1)
-	r.GET("/tmpls2", loadTmpls2)
-	r.GET("/tmpls3", loadTmpls3)
-
-	err := r.Run()
-	if err != nil {
-		return
-	}
+	db.TestDB()
 }
 
 func ping(c *gin.Context) {
@@ -104,4 +108,8 @@ func loadTmpls3(c *gin.Context) {
 		panic(err)
 	}
 	c.IndentedJSON(http.StatusOK, dat)
+}
+
+func md(c *gin.Context) {
+	db.TestDB()
 }
