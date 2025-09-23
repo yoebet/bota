@@ -1,0 +1,21 @@
+### transaction-getstatus
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=transaction
+    &action=getstatus
+    &txhash=0xd77ede05868917dd3c8a39df85a3b50bc8ea9f76e63f1f454e95eb16ce060f88
+    &apikey={{apikey}}
+
+>> ./data/transaction-getstatus.json
+
+
+### transaction-gettxreceiptstatus
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=transaction
+    &action=gettxreceiptstatus
+    &txhash=0xd77ede05868917dd3c8a39df85a3b50bc8ea9f76e63f1f454e95eb16ce060f88
+    &apikey={{apikey}}
+
+>> ./data/transaction-gettxreceiptstatus.json
+

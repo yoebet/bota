@@ -59,7 +59,17 @@ GET https://api.etherscan.io/v2/api
     ?chainid={{chainid}}
     &module=account
     &action=txlistinternal
-    &address={{address}}
+    &txhash=0xd77ede05868917dd3c8a39df85a3b50bc8ea9f76e63f1f454e95eb16ce060f88
+    &apikey={{apikey}}
+
+>> ./data/account-txlistinternal.json
+
+
+### account-txlistinternal-byBlockRange
+GET https://api.etherscan.io/v2/api
+    ?chainid={{chainid}}
+    &module=account
+    &action=txlistinternal
     &startblock=0
     &endblock=99999999
     &page=1
@@ -67,7 +77,7 @@ GET https://api.etherscan.io/v2/api
     &sort=asc
     &apikey={{apikey}}
 
->> ./data/account-txlistinternal.json
+>> ./data/account-txlistinternal-byBlockRange.json
 
 
 ### account-tokenbalance

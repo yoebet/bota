@@ -25,7 +25,7 @@ GET https://api.etherscan.io/v2/api
     ?chainid={{chainid}}
     &module=proxy
     &action=eth_getTransactionByHash
-    &txhash=0xa6e8be83551c89ebe4fdffa9430a06d34cff9dace85c81f3e9bafadfda43c028
+    &txhash={{txhash}}
     &apikey={{apikey}}
 
 >> ./data/proxy-eth_getTransactionByHash.json
@@ -48,7 +48,7 @@ GET https://api.etherscan.io/v2/api
     ?chainid={{chainid}}
     &module=proxy
     &action=eth_getTransactionReceipt
-    &txhash=0xa6e8be83551c89ebe4fdffa9430a06d34cff9dace85c81f3e9bafadfda43c028
+    &txhash={{txhash}}
     &apikey={{apikey}}
 
 >> ./data/proxy-eth_getTransactionReceipt.json
